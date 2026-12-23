@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.mat
+*.mldatx
+*.slx
+*.slxc
+*.mdl
+*.out
+*.obj
+*.exe
+*.log
+*.pem
+*.key
