@@ -6,6 +6,8 @@ An engineering portfolio case study from **SE 420, Digital Control Systems, Fall
 
 The project combines control theory, embedded firmware, experimental data acquisition, and hardware validation. This repository includes figures reconstructed from my recorded laboratory experiments and an independently runnable balancing simulation.
 
+**Final hardware outcome:** Successfully swung the physical rotary pendulum up and maintained upright balance during the final laboratory experiment.
+
 ## My engineering contributions
 
 - **System identification:** Acquired encoder-derived DC motor response data at 5 ms intervals and used MATLAB to develop discrete transfer-function models from measured input/output data.
@@ -70,7 +72,7 @@ The final Lab 9–10 source records my implementation of:
 4. Angle wrapping and angular velocity estimation from sampled encoder readings.
 5. Observer-based feedback and embedded C updates within a 5 ms control interrupt.
 
-The saved final implementation demonstrates the controller architecture. The numerical hardware results shown above come from the earlier recorded motor and feedback-control experiments. A final pendulum balance-duration measurement or hardware video is unavailable in the repository.
+I validated swing-up and upright balancing on the physical laboratory pendulum. My final controller implementation documents the control architecture. The numerical measurements above come from the earlier recorded motor and feedback-control experiments. The archived repository has no final balancing-duration measurement or video.
 
 ## Runnable balancing simulation
 

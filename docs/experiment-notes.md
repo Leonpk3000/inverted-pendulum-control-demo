@@ -12,7 +12,7 @@ The engineering work was completed across the Fall 2026 digital control laborato
 | Velocity feedback | Serial capture of 2,205 velocity/reference/command samples | PI feedback, friction compensation, command limit, and anti-windup |
 | Position control | Embedded C implementation and Control System Designer session | Filtered derivative, PD/PID mode switching, and root-locus design |
 | ADC-feedback tracking | Three MATLAB captures with direct and filtered references | Reference shaping, oversampled analog feedback, PID control, and recorded tracking comparison |
-| Rotary pendulum swing-up and balance | Lab 9 source and later Lab 9 final revision | Model-based state feedback, energy-based swing-up, switching and capture logic |
+| Rotary pendulum swing-up and balance | Lab 9 source, final revision, and author-confirmed hardware outcome | Model-based state feedback, energy-based swing-up, switching and capture logic, successful physical swing-up and upright balancing |
 | State estimation | Lab 10 revision, MATLAB observer design, and Simulink observer model | Discrete observer gain design, state-estimate updates, and observer-based C feedback |
 
 ## Recorded data and metrics
@@ -51,7 +51,7 @@ During swing-up, the controller uses pendulum energy and motion direction to cho
 
 The final embedded implementation uses a nominal 5 ms control interrupt. The earlier motor velocity/position control loops use nominal 1 ms timer intervals while serial captures are generally sampled at about 5 ms. Course-provided drivers handle the hardware interfaces.
 
-The repository preserves evidence of controller implementation and iteration through the Lab 10 revision. The archived values available for the figures are earlier motor and ADC-feedback experiments. Quantitative swing-up or upright-hold performance is therefore outside the measured results shown here.
+The final physical experiment achieved swing-up and upright self-balancing, as confirmed by the project author. The repository preserves evidence of the controller implementation and iteration through the Lab 10 revision. The archived values available for the figures are earlier motor and ADC-feedback experiments. No quantified swing-up time, upright-hold duration, or final hardware video was retained in the inspected repository.
 
 ## Independent local stabilization model
 
